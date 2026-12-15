@@ -1,0 +1,12 @@
+.product__image {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  overflow: hidden; /* the zoom stays inside */
+  font-size: 90px;
+  background: #eef2f6;
+  border-radius: 12px;
+}
+
+.product__image > * { transition: transform 0.3s; }
+.product:hover .product__image > * { transform: scale(1.12); }

@@ -1,0 +1,7 @@
+.product__title a { color: inherit; text-decoration: none; }
+
+.product__title a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}

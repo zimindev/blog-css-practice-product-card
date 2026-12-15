@@ -1,0 +1,26 @@
+.product__badge {
+  position: absolute;
+  top: 24px;
+  left: 24px;
+  z-index: 1;
+  padding: 4px 10px;
+  font-weight: 700;
+  color: #fff;
+  background: #cf222e;
+  border-radius: 20px;
+}
+
+.product__button {
+  position: relative; /* above the stretched link */
+  z-index: 1;
+  padding: 12px;
+  font: inherit;
+  font-weight: 600;
+  color: #fff;
+  background: #1f6feb;
+  border: 0;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.product__button:hover { background: #1158c7; }
